@@ -1,12 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Brynne Alexander - Content</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1> Contact Page</h1>
-    <a href="index.html">Home</a>
+
+    <div class="container">
+        <div class="window">
+            <div class="browser-bar">
+                <span class="bar-title">Contact</span>
+                <div class="window-controls">
+                    <button class="minimize">_</button>
+                    <button class="maximize">▢</button>
+                    <button class="close">X</button>
+                </div>
+            </div>
+
+            <div class="window-content">
+                <section class="contact-box">
+                    <header>
+                        <h1>Contact Me</h1>
+                    </header>
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="_replyto" required>
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <button type="submit" class="send-btn">Send</button>
+                    </form>
+                </section>
+
+                <a href="index.html" class="home-button" target="_blank">Return Home</a>
+            </div>
+        </div>
+    </div>
+
 </body>
+
 </html>
